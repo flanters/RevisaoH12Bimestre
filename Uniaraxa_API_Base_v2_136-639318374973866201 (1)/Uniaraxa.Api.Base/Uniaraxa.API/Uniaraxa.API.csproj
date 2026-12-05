@@ -5,6 +5,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Remove="Controllers\JogosController.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Controllers\JogosController.cs" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="../Uniaraxa.Domain/Uniaraxa.Domain.csproj" />
     <ProjectReference Include="../Uniaraxa.Infra/Uniaraxa.Infra.csproj" />
     <ProjectReference Include="../Uniaraxa.Service/Uniaraxa.Service.csproj" />

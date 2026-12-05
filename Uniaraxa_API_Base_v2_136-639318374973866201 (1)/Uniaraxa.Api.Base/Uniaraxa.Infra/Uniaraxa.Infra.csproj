@@ -5,6 +5,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Remove="Repositories\JogoRepository.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Repositories\JogoRepository.cs" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="../Uniaraxa.Domain/Uniaraxa.Domain.csproj" />
     <PackageReference Include="Dapper" Version="2.1.35" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.12" />

@@ -1,10 +1,15 @@
 using Uniaraxa.Infra.Context;
 using Microsoft.Data.Sqlite;
+using Uniaraxa.Domain.Interfaces;
+using System.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddScoped<IJogoRepository, JogoRepository>();
+builder.Services.AddScoped<IJogoService, JogoService>();
+builder.Services.AddScoped<IDbConnection>(sp => new SqliteConnection(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var config = new SqliteConnectionStringBuilder(
     builder.Configuration.GetConnectionString("DefaultConnection")
